@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.10.0](https://github.com/open-meteo/open-meteo/compare/1.9.0...1.10.0) (2026-12-16)
+
+
+### Features
+
+* **DNI calculation:** Use Meinel & Meinel (1976) direct-beam transmission ([#2437](https://github.com/open-meteo/open-meteo/issues/2437)) ([db3bc57](https://github.com/open-meteo/open-meteo/commit/db3bc577ba2095ce44054fab932e665c135b56fd))
+
+
+### Bug Fixes
+
+* cams europe unit conversion ([#2439](https://github.com/open-meteo/open-meteo/issues/2439)) ([18c9926](https://github.com/open-meteo/open-meteo/commit/18c9926b0f4e6005eac4dee96d0ec90b9dd448d8))
+* IFS elevation correction ([#2451](https://github.com/open-meteo/open-meteo/issues/2451)) ([6e40383](https://github.com/open-meteo/open-meteo/commit/6e403839f3cace763608afd4e960bfc749ac1230))
+* Interpolation bounds at fraction 0 and 1 ([#2452](https://github.com/open-meteo/open-meteo/issues/2452)) ([1b3e088](https://github.com/open-meteo/open-meteo/commit/1b3e088ef66b3766d6726027100307dc20b6802a))
+* keep the last frame in linear and linear-degrees time interpolation ([#2230](https://github.com/open-meteo/open-meteo/issues/2230)) ([1d6c031](https://github.com/open-meteo/open-meteo/commit/1d6c0312fe466daa8f3a4bda4dea485b5a1a7a96))
+
 ## [1.9.0](https://github.com/open-meteo/open-meteo/compare/1.8.0...1.9.0) (2026-12-14)
 
 
